@@ -1,4 +1,4 @@
-# NEXUS AI 🧠
+# NEXUS AI 
 ### Multi-Agent Enterprise Intelligence System
 
 NEXUS AI is an AI-powered enterprise intelligence platform that combines **Retrieval-Augmented Generation (RAG), multi-agent orchestration, and web research** to answer questions using both internal documents and external information.
