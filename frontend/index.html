@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS AI - Enterprise Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>NEXUS AI</h2>
+            </div>
+
+            <button id="new-chat-btn" class="new-chat-btn">
+                + New Conversation
+            </button>
+
+            <div class="sidebar-menu">
+
+                <p class="menu-heading">WORKSPACE</p>
+
+                <button class="menu-item active" data-page="chat">
+                    Chat
+                </button>
+
+                <button class="menu-item" data-page="documents">
+                    Documents
+                </button>
+
+                <button class="menu-item" data-page="analytics">
+                    Analytics
+                </button>
+
+            </div>
+
+            <div class="sidebar-footer">
+                <p>Powered by AI</p>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <h3>Enterprise Intelligence Workspace</h3>
+                <span class="status">System Online</span>
+            </header>
+
+
+            <!-- Chat Page -->
+            <section id="chat-page" class="page active">
+
+                <div class="welcome-section">
+
+                    <h1>Welcome to NEXUS AI</h1>
+
+                    <p>
+                        Your intelligent enterprise research
+                        and knowledge assistant.
+                    </p>
+
+                </div>
+
+                <div id="chat-messages" class="chat-messages">
+
+                    <div class="welcome-card">
+                        <h2>What can I help you with?</h2>
+
+                        <p>
+                            Ask questions about uploaded documents
+                            or research information from the web.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="chat-input-container">
+
+                    <textarea
+                        id="user-input"
+                        placeholder="Ask NEXUS AI anything..."
+                        rows="2">
+                    </textarea>
+
+                    <button id="send-btn">
+                        Send
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Documents Page -->
+            <section id="documents-page" class="page">
+
+                <h1>Documents</h1>
+
+                <p>Upload company PDFs to your knowledge base.</p>
+
+                <div class="upload-box">
+
+                    <input
+                        type="file"
+                        id="file-input"
+                        accept=".pdf">
+
+                    <button id="upload-btn">
+                        Upload Document
+                    </button>
+
+                    <p id="upload-status"></p>
+
+                </div>
+
+            </section>
+
+
+            <!-- Analytics Page -->
+            <section id="analytics-page" class="page">
+
+                <h1>Analytics Dashboard</h1>
+
+                <p>Monitor NEXUS AI performance and usage.</p>
+
+                <button id="refresh-analytics-btn">
+                    Refresh Analytics
+                </button>
+
+                <div id="analytics-content"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
